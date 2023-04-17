@@ -1,6 +1,6 @@
 # Welcome to P-Shooters: Udon Prefab for VRChat Particle Shooters
 
-> **NOTICE**: This wiki applies only to Version 2 of P-Shooters which is still a work in progress
+> **Note**: This wiki applies only to Version 2 of P-Shooters which is still a work in progress
 
 P-Shooters is a powerful, modular, and easy-to-use Unity prefab designed to help developers create immersive and engaging gun games in VRChat. With a focus on customizability, performance, and low latency, P-Shooters provides a fully-featured foundation for creating a wide range of VRChat shooting games, from simple arcade-style PvPs to complex simulations with realistic bullet counting and reload mechanics.
 
