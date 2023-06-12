@@ -4,7 +4,7 @@
 
 1. Download and install the VRChat Creator Companion (VCC) through the [VRChat website](https://vrchat.com/home/download)
 2. Add all the dependencies of P-Shooters to VCC. There are two ways to do this
-    1. Add my VCC listing by clicking [this link](vcc://mmmaellon.github.io/MMMaellonVCCListing/index.json)
+    1. Add my VCC listing by clicking Add to VCC on my [VCC Listing Page](https://mmmaellon.github.io/MMMaellonVCCListing/). There are multiple add buttons, but they all do the same thing.
     2. Manually add the following prefabs by visiting their individual VCC listings: [SmartObjectSync](https://mmmaellon.github.io/SmartObjectSync/), [CyanPlayerObjectPool](https://cyanlaser.github.io/CyanPlayerObjectPool/), and [P-Shooters](https://mmmaellon.github.io/P-Shooters/)
 
 Alternatively, if you want to do things the hard way, you can use the links above to download the .zip archives instead.
